@@ -2,7 +2,7 @@
 
 **Screencast - To see an introduction to Rendering a 3D Model [click here](https://youtu.be/sM2Psck7aZ8) for the video and [click here](https://www.dropbox.com/s/w9x9pxkz0meucps/GDApp%20-%20Rendering%20a%20Model%20-%20v1.0.rar?dl=0) for the ZIP file of resources**
 
-** Screencast - To see what we are trying to achieve with the multi-screen view and controllers click [here](https://youtu.be/o8pBDD9srAg).**
+** Screencast - To see what we are trying to achieve with the multi-screen view and controllers click [here](https://youtu.be/o8pBDD9srAg). **
 
 **Screencast - For a discussion of the ContentDictionary [click here](https://youtu.be/LOYfOYfXLos).**
 
