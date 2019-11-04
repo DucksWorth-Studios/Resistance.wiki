@@ -13,3 +13,19 @@ Welcome to the Resistance wiki!
 - [6. Simplified EventData, UIProgressController, adding PickupParameters](https://github.com/DucksWorth-Studios/Resistance/wiki/6.-Simplified-EventData,-UIProgressController,-adding-PickupParameters)
 
 - [Screencasts](https://github.com/DucksWorth-Studios/Resistance/wiki/Screencasts)
+
+# Branches
+```
+bug/
+gameplay/
+feature/
+level/
+sound/
+interactions/
+ui/
+wiki/
+```
+
+```
+lowerCamelCase/lowerCamelCase
+```
