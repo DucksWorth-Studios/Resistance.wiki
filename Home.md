@@ -23,6 +23,7 @@ level/
 sound/
 interactions/
 ui/
+wip/
 wiki/
 ```
 
